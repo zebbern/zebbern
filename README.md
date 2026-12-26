@@ -17,7 +17,7 @@ I find and disclose vulnerabilities, compete in CTFs and build open-source tools
 
 ### Security research
 
-- **Ten CVEs in 2026**, all in open-source npm packages. Four are rated critical, and I share the credit for three.
+- **Ten CVEs in 2026**, all in open-source npm packages. Four are rated critical.
 - **NASA** accepted my report as Priority 1, the highest severity on Bugcrowd's scale.
 
 Write-ups:
