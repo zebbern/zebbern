@@ -1,45 +1,79 @@
+<div>
+  <h5>
+<img align="left" src="https://www.hackthebox.com/badge/image/2705785">
+<img align="right" src="https://komarev.com/ghpvc/?username=zebbern&label=Profile+views&color=2d3748&style=for-the-badge">
+  </h5>
+</div>
+
+
+<h1 align="center">Hunting bugs, building tools.</h1>
+
+Security researcher and full-stack developer in Norway. I find and disclose vulnerabilities, compete in CTFs and build open-source tools.
+
+**[For more information visit zebbern.com](https://zebbern.com)**
+
+<div align="center">
+    
+  <img src="black.png" width="17%" alt="Left Image">
+  <img src="arrow2.png" width="13%" alt="Right Image">
+  <img src="test9.gif" width="20%" alt="Center Image">
+  <img src="arrow2b.png" width="13%" alt="Right Image">
+  <img src="blue.png" width="17%" alt="Right Image">
+      
+</div>
+
+<div align="center">
+  <table border="1">
+    <tr>
+      <td align="center"><kbd>👨‍💻 Ethical Hacker</kbd></td>
+      <td align="center"><kbd>🛡️ Automation+</kbd></td>
+      <td align="center"><kbd>🏆 Fullstack</kbd></td>
+      <td align="center"><kbd>💻 Certs In Progress</kbd></td>
+    </tr>
+  </table>
+</div>
+
 <div align="center">
 
-<h1>Hunting bugs, building tools.</h1>
+<br>
 
-Security researcher and full-stack developer in Norway.
-I find and disclose vulnerabilities, compete in CTFs and build open-source tools.
-
-**[zebbern.com](https://zebbern.com)** &nbsp;•&nbsp; [CVEs](https://github.com/zebbernCVE) &nbsp;•&nbsp; [LinkedIn](https://www.linkedin.com/in/zebbern/) &nbsp;•&nbsp; [Email](mailto:z_r@tuta.com)
-
-<img src="black.png" width="17%" alt="">
-<img src="arrow2.png" width="13%" alt="">
-<img src="test9.gif" width="20%" alt="">
-<img src="arrow2b.png" width="13%" alt="">
-<img src="blue.png" width="17%" alt="">
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zebbern&theme=ayu_mirage)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zebbern&theme=ayu_mirage)
 
 </div>
 
-### Security research
+<br>
+<h3 align="center"><code>Mostly Work With:</code></h3>
 
-- **Ten CVEs in 2026**, all in open-source npm packages. Four are rated critical.
-- **NASA** accepted my report as Priority 1, the highest severity on Bugcrowd's scale.
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,cs,python,github,docker,aws,java,mysql,raspberrypi" />
+  </a>
+</p>
 
-Write-ups:
 
-- [A line break in a file path could delete files through basic-ftp](https://zebbern.com/posts/basic-ftp-command-injection/) (almost 34 million downloads a week)
-- [The Git setting that simple-git's safety check forgot](https://zebbern.com/posts/simple-git-fsmonitor/)
-- [One link could change your data in a RedwoodSDK app](https://zebbern.com/posts/rwsdk-csrf/)
-- [How a file name could run commands in textract](https://zebbern.com/posts/textract-command-injection/)
+</div>
 
-### CTF
+---
 
-- **9th of 1,602 teams** at Huntress CTF 2026, playing alone, with all 561 challenges solved
-- **Finalist** in Cyberlandslaget 2026, the selection for Norway's European Cybersecurity Challenge team
-- **1st place** at HeltSikker CTF 2025, playing solo
-- **Pro Hacker** on Hack The Box
+<div align="center">
 
-### Tools
+### Connect Via
 
-| | |
-| --- | --- |
-| [claude-code-guide](https://github.com/zebbern/claude-code-guide) | Reference guide to Claude Code, with more than 4,700 stars |
-| [SecToolbox](https://github.com/sectoolbox/sectoolbox) | Analysis tools for CTFs: packet captures, images, audio and logs. Built with Opkimmi |
-| [RepoLens](https://github.com/zebbern/repolens) | Scans GitHub repositories in the browser for security and code quality problems |
-| [PocMap](https://github.com/zebbern/pocmap) | Looks up a CVE in NVD, CISA KEV, EPSS, Exploit-DB and more |
-| [hacktricks-mcp](https://github.com/zebbern/hacktricks-mcp) | Offline search in security references for AI agents |
+<br>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/zebbern/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="35" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:z_r@tuta.com">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="35" alt="Email"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://zebbern.com/contact" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" width="35" alt="Website"/>
+  </a>
+</p>
+
+</div>
